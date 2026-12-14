@@ -1,0 +1,6 @@
+{
+  "name": "Doctor Availability Admin Dashboard",
+  "description": "Medical Admin Dashboard for managing doctor schedules, availability statistics, and CRUD operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
